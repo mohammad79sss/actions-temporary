@@ -1,0 +1,21 @@
+name : Deploy Html
+
+on:
+  push:
+    branches:
+      - master
+
+jobs:
+  deploy:
+    runs-on: ubuntu-20.04
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Print message
+        run: echo "GitHub Actions is working!"
+
+      - name: List files
+        run: ls -la
+
